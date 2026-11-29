@@ -21,7 +21,7 @@
 [![wakatime](https://wakatime.com/badge/user/9def8702-3d6c-43f9-8338-45466b0dee1c.svg)](https://wakatime.com/@9def8702-3d6c-43f9-8338-45466b0dee1c)
 
 <!--START_SECTION:activity-->
-1. ℹ️ Assigned PR [#1](https://github.com/weslleymurdock/retroportable/pull/1) in [weslleymurdock/retroportable](https://github.com/weslleymurdock/retroportable)
+1. ℹ️ Labeled PR [#7](https://github.com/remotecodehub/KuroganesEcho/pull/7) in [remotecodehub/KuroganesEcho](https://github.com/remotecodehub/KuroganesEcho)
 <!--END_SECTION:activity-->
 
 ```yaml
