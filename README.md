@@ -21,7 +21,7 @@
 [![wakatime](https://wakatime.com/badge/user/9def8702-3d6c-43f9-8338-45466b0dee1c.svg)](https://wakatime.com/@9def8702-3d6c-43f9-8338-45466b0dee1c)
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled PR [#7](https://github.com/remotecodehub/KuroganesEcho/pull/7) in [remotecodehub/KuroganesEcho](https://github.com/remotecodehub/KuroganesEcho)
+1. 🎉 Merged PR [#121](https://github.com/remotecodehub/libpjsua2maui/pull/121) in [remotecodehub/libpjsua2maui](https://github.com/remotecodehub/libpjsua2maui)
 <!--END_SECTION:activity-->
 
 ```yaml
