@@ -10,7 +10,9 @@
 
 ---
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=weslleymurdock&theme=0&v=1)](https://git-wrapped.com/profiles/weslleymurdock)
+<a href="https://git-wrapped.com/profiles/weslleymurdock">
+  <img src="https://git-wrapped.com/api/github/wrapped-card?username=weslleymurdock&theme=0&v=1" alt="My 2026 GitHub Wrapped" />
+</a>
 
 ---
 
