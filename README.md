@@ -10,7 +10,7 @@
 
 ---
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=weslleymurdock&theme=0)](https://git-wrapped.com/profiles/weslleymurdock)
+[[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=weslleymurdock&theme=0)](https://git-wrapped.com/profiles/weslleymurdock)](https://git-wrapped.com/?u=weslleymurdock&s=summary)
 
 ---
 
