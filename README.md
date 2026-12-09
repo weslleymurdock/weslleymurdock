@@ -10,13 +10,9 @@
 
 ---
 
-<p
- align="center">
-  <img
-  src="https://socialify.git.ci/weslleymurdock/weslleymurdock/image?font=Source%20Code%20Pro&forks=0&issues=0&language=1&name=1&owner=1&pattern=Plus&pulls=0&stargazers=0&theme=Dark"
-  alt="weslleymurdock" width="700" height="300" >
- </img>
-</p>
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=weslleymurdock&theme=0)](https://git-wrapped.com/profiles/weslleymurdock)
+
+---
 
 [![wakatime](https://wakatime.com/badge/user/9def8702-3d6c-43f9-8338-45466b0dee1c.svg)](https://wakatime.com/@9def8702-3d6c-43f9-8338-45466b0dee1c)
 
