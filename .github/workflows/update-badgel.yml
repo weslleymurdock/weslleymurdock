@@ -1,0 +1,34 @@
+name: Update GitHub Wrapped Card
+
+on:
+  schedule:
+    - cron: '0 3 * * *' # Roda todo dia às 03:00 UTC (00:00 BRT)
+  workflow_dispatch:    # Permite disparar manualmente na aba Actions
+
+permissions:
+  contents: write
+
+jobs:
+  update-card:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download GitHub Wrapped Card
+        run: |
+          mkdir -p assets
+          curl -fsSL --max-time 60 \
+            -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" \
+            "https://git-wrapped.com/api/github/wrapped-card?username=weslleymurdock&theme=0" \
+            -o assets/github-wrapped-2026.png
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/github-wrapped-2026.png
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update GitHub Wrapped 2026 card"
+            git push
+          fi
