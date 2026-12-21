@@ -17,7 +17,7 @@
 [![wakatime](https://wakatime.com/badge/user/9def8702-3d6c-43f9-8338-45466b0dee1c.svg)](https://wakatime.com/@9def8702-3d6c-43f9-8338-45466b0dee1c)
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4999](https://github.com/pjsip/pjproject/pull/4999) in [pjsip/pjproject](https://github.com/pjsip/pjproject)
+1. ❗ Opened issue [#54](https://github.com/weslleymurdock/MonoGame/issues/54) in [weslleymurdock/MonoGame](https://github.com/weslleymurdock/MonoGame)
 <!--END_SECTION:activity-->
 
 ```yaml
